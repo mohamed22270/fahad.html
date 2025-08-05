@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eng. Mohamed Gamal</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      height: 100vh;
+      background: black;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Orbitron', sans-serif;
+      color: white;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .main-title {
+      font-size: 2.8rem;
+      color: #00ff99;
+      text-shadow: 0 0 10px #00ff99, 0 0 25px #00ff99;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .profile-img {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #00ff99;
+      box-shadow: 0 0 15px #00ff99;
+      margin-bottom: 20px;
+      transition: transform 0.3s ease;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      color: #00ff99;
+      text-shadow: 0 0 10px #00ff99, 0 0 20px #00ff99;
+      margin-bottom: 20px;
+    }
+
+    .social-links {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .social-links a {
+      color: #00ff99;
+      text-decoration: none;
+      font-size: 1.2rem;
+      transition: color 0.3s;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .social-links a:hover {
+      color: #fff;
+    }
+
+    @keyframes shake {
+      0% { transform: translateX(0); }
+      20% { transform: translateX(-5px); }
+      40% { transform: translateX(5px); }
+      60% { transform: translateX(-5px); }
+      80% { transform: translateX(5px); }
+      100% { transform: translateX(0); }
+    }
+
+    .shake {
+      animation: shake 0.5s;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="main-title"> "   Fahad  " </div>
+    <img src="profile.jpg" alt="Eng. Mohamed Gamal" class="profile-img" id="profile-img">
+    <h1>Eng. Mohamed Gamal</h1>
+    <div class="social-links">
+      <a href="https://www.instagram.com/fahad_gamal1/profilecard/?igsh=a3NraWdjNXU1Yzd3" target="_blank" onclick="animateBeforeLink(event, this.href)">
+        <i class="fab fa-instagram"></i> Instagram
+      </a>
+      <a href="https://wa.me/201090719576" target="_blank" onclick="animateBeforeLink(event, this.href)">
+        <i class="fab fa-whatsapp"></i> WhatsApp
+      </a>
+      <a href="https://www.facebook.com/share/15zeJr3tht/" target="_blank" onclick="animateBeforeLink(event, this.href)">
+        <i class="fab fa-facebook"></i> Facebook
+      </a>
+      <a href="https://www.tiktok.com/@afdghfdf?_t=ZS-8ycbDmtji6c&_r=1" target="_blank" onclick="animateBeforeLink(event, this.href)">
+        <i class="fab fa-tiktok"></i> TikTok
+      </a>
+      <a href="https://t.me/Mohamm2420" target="_blank" onclick="animateBeforeLink(event, this.href)">
+        <i class="fab fa-telegram-plane"></i> Telegram
+      </a>
+      <a href="https://www.binance.com/en/user/YOUR_ID" target="_blank" onclick="animateBeforeLink(event, this.href)">
+        <i class="fas fa-coins"></i> Binance
+      </a>
+    </div>
+  </div>
+
+  <script>
+    function animateBeforeLink(event, url) {
+      event.preventDefault();
+      const img = document.getElementById('profile-img');
+      img.classList.add('shake');
+
+      setTimeout(() => {
+        img.classList.remove('shake');
+        window.open(url, '_blank');
+      }, 500);
+    }
+  </script>
+</body>
+</html>
